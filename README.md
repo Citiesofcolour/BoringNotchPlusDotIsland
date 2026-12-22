@@ -1,5 +1,3 @@
-Copy this directly into your fork’s README.md:
-
 # Dot Island
 
 ### Your AI companion, right in the macOS notch.
