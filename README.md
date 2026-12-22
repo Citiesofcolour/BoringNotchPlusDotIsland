@@ -1,122 +1,36 @@
-## boringNotch+
+Copy this directly into your fork’s README.md:
 
-![Build & Test](https://github.com/TheBoredTeam/boring.notch/actions/workflows/cicd.yml/badge.svg)
+# Dot Island
 
-<img width="150" src="https://github.com/user-attachments/assets/e96f6110-ffad-4d8b-a02d-ead87b7edbe1" />
+### Your AI companion, right in the macOS notch.
 
-## Download
+Dot Island is an independent, open-source exploration inspired by [Boring Notch](https://github.com/TheBoredTeam/boring.notch), reimagining the MacBook notch as an interactive home for ChatGPT's Dot.
 
-<a href="https://mustafaramx.com/apps/boringnotchplus/" target="_blank"><img width="200" src="https://www.adviksoft.com/blog/wp-content/uploads/2023/09/editor_download_mac.png" /></a>
+The goal is to combine Boring Notch's fluid animations and native macOS experience with a personal AI companion that remains quietly accessible throughout the day.
 
-> \[!IMPORTANT]
-> This is a custom enhanced build of BoringNotch with new features and fixes. First time launching on macOS will show a security popup. Go to **Settings > Privacy & Security** and click **Open Anyway**. You only need to do this once.
+## Vision
 
-[![Watch the demo](https://static.wixstatic.com/media/4888ba_6f551c29896c45ea9447b30ca18747e6~mv2.png/v1/fill/w_1480,h_268,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/4888ba_6f551c29896c45ea9447b30ca18747e6~mv2.png)](https://video.wixstatic.com/video/4888ba_9d0f8ceee27b49d7b986802c7df1f89b/360p/mp4/file.mp4)
+Rather than building another AI chatbot, Dot Island aims to provide a seamless, persistent entry point to an existing ChatGPT Dot conversation, preserving the experience users already know.
 
-## What is boringNotch+?
+## Planned features
 
-**boringNotch+** is my enhanced fork of the original [BoringNotch](https://github.com/mustafa-ramax/BoringNotchPlus) app. It's a macOS menu bar utility that transforms the screen notch into something smart, dynamic, and personal. I added new widgets, polished existing ones, improved performance, and fixed annoying bugs.
+- Animated Dot character with expressive idle, hover, and interaction states.
+- Dynamic Island-style expansion and collapse.
+- Direct access to the existing Dot conversation and native voice controls, where supported.
+- Support for physical MacBook notches and simulated notches on other displays.
+- Native macOS design, with smooth animations and reduced-motion accessibility.
+- Local configuration and minimal permissions, without a separate AI subscription.
 
-### Live Preview ➡ [https://mustafaramx.com/post/make-your-mac-notch-useful-with-boringnotch-download/](https://mustafaramx.com/post/make-your-mac-notch-useful-with-boringnotch-download/)
+## Privacy and architecture
 
-## Key Features (New & Improved)
+Dot Island is designed as a companion interface, not a replacement for ChatGPT. It will favor supported shortcuts and links rather than accessing private chat databases, collecting credentials, or independently recording conversations.
 
-### ✨ Now Playing
+## Development status
 
-* Shows your current track from Apple Music or Spotify
-* Displays album art, song title, and artist in the notch
-* Updates live as songs change
+Early-stage experimental project. The integration with ChatGPT's native Dot interface is being explored; direct embedding and live conversation synchronization are not currently supported or confirmed.
 
-### 📷 Mirror Preview (Improved by Me)
+## Acknowledgments and license
 
-* Live front camera preview in the notch
-* Built-in toggle: turn it on/off instantly
-* Privacy-focused and performance-friendly
+Built upon the work of [TheBoredTeam and Boring Notch contributors](https://github.com/TheBoredTeam/boring.notch). This derivative preserves the upstream GPL-3.0 license.
 
-### ⏰ Pomodoro Timer (Fully Coded by Me)
-
-* Built-in Pomodoro cycles with visual + audio feedback
-* Smart sneak peek every few mins to stay focused
-* Auto breaks, timer reset, total tracking
-
-### 📋 Clipboard History (Clipboard 2.0 by Me)
-
-* Stores last 48 copied items across devices
-* Pin/unpin support, search, smooth UI, grouped by app
-
-### ⚡ Battery Info
-
-* See battery %, charging status, estimated time left
-* Minimal and smart icon inside the notch
-
-### 🗓️ Calendar & Date
-
-* Shows today's date and upcoming event
-* Syncs with native macOS Calendar
-
-### 🔮 Sneak Peek Engine
-
-* Automatically displays widgets every few mins
-* Custom intervals and duration
-* Works with music, pomodoro, clipboard, etc.
-
-<img width="100%" src="https://public-files.gumroad.com/mt23xkf4f5zanbfeozwz5y4mx3x5" />
-
-* Live front camera preview in the notch
-* Built-in toggle: turn it on/off instantly
-* Privacy-focused and performance-friendly
-
-### ⏰ Pomodoro Timer (Fully Coded by Me)
-
-* Built-in Pomodoro cycles with visual + audio feedback
-* Smart sneak peek every few mins to stay focused
-* Auto breaks, timer reset, total tracking
-
-### 📋 Clipboard History (Clipboard 2.0 by Me)
-
-* Stores last 48 copied items across devices
-* Pin/unpin support, search, smooth UI, grouped by app
-
-### ⚡ Battery Info
-
-* See battery %, charging status, estimated time left
-* Minimal and smart icon inside the notch
-
-### 🗓️ Calendar & Date
-
-* Shows today's date and upcoming event
-* Syncs with native macOS Calendar
-
-### 🔮 Sneak Peek Engine
-
-* Automatically displays widgets every few mins
-* Custom intervals and duration
-* Works with music, pomodoro, clipboard, etc.
-
-## Why boringNotch+?
-
-* My own fork with real features, not just ideas
-* Custom settings and behavior for real-world use
-* You can still build it yourself for free from the source
-
-If you found my work helpful, support me with a symbolic coffee ☕ to help keep the updates flowing. [https://buymeacoffee.com/mustafa.ramax](https://buymeacoffee.com/mustafa.ramax)
-
-## Support & Community
-
-* 🚸 Website: [mustafaramx.com](https://mustafaramx.com)
-* 🌈 Get boringNotch+: [https://mustafaramx.com/apps/boringnotchplus/](https://mustafaramx.com/apps/boringnotchplus/)
-
-## Credits
-
-Built on top of the amazing open-source [BoringNotch](https://github.com/mustafa-ramax/BoringNotchPlus) by the original team. My fork adds new features, but the heart remains open and collaborative.
-
-Thanks to:
-
-* TheBoredTeam for the original project
-* Lakr233 for NotchDrop integration
-* All the users testing and giving feedback!
-
----
-
-Made with ❤️ + SwiftUI in Sydney, by Mustafa Ramadan
-[https://buymeacoffee.com/mustafa.ramax](https://buymeacoffee.com/mustafa.ramax)
+This is an independent community project and is not affiliated with or endorsed by OpenAI or Apple.
